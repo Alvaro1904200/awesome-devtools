@@ -144,6 +144,12 @@
 - **Pricing:** Free tier available
 - [Try Better Stack](https://betterstack.com)
 
+### Self-Hosted Website Monitoring: SiteWatcher
+- **Why:** HTTP availability and response-time history, plus TLS and domain expiry checks
+- **Best for:** Monitoring websites and sharing a public status page from your own server
+- **Pricing:** Free, MIT-licensed software. You provide the hosting
+- [View SiteWatcher](https://github.com/NikKurkov/sitewatcher)
+
 ### Error Tracking: Sentry
 - **Why:** Industry standard, great integrations
 - **Best for:** Error monitoring
